@@ -53,7 +53,7 @@ The project involves several departments that contribute to supplier management,
 | Thomas Moreau | Logistics Manager | Inventory management, goods reception, quantity and quality verification, and delivery monitoring. |
 | Julie Martin | Production Manager | Manufacturing of electromechanical components, detection and reporting of production non-conformities. |
 | Nicolas Petit | Data Steward | Data quality monitoring, data documentation, definition of data quality rules and oversight of their implementation across departments. |
-| Data Analyst | Project Implementation | Business requirements analysis, data integration, data quality assessment, KPI definition and development of BI reports. |
+| Data Analyst : Diana PEMHA | Project Implementation | Business requirements analysis, data integration, data quality assessment, KPI definition and development of BI reports. |
 
 # 4. Project Objectives
 
